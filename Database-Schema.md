@@ -28,33 +28,32 @@
 | createdAt      | timestamp   | not null
 | updatedAt      | timestamp   | not null
 
-## `Users`
+## `comments`
 | Column Name    | Data Type   | Details                  |
 | -------------- | ----------- | ------------------------
 | id             | integer     | not null, primary key
-| username       | string      | not null,  unique
-| email          | string      | 
-| hashedPassword | string      | not null
+| user_id        | integer     | not null
+| post_id        | integer     | not null
+| caption        | text        | 
 | createdAt      | timestamp   | not null
 | updatedAt      | timestamp   | not null
 
-## `Users`
+## `photos`
 | Column Name    | Data Type   | Details                  |
 | -------------- | ----------- | ------------------------
 | id             | integer     | not null, primary key
-| username       | string      | not null,  unique
-| email          | string      | 
-| hashedPassword | string      | not null
+| post_id        | integer     | not null
+| URL            | string      | 
 | createdAt      | timestamp   | not null
 | updatedAt      | timestamp   | not null
 
-## `Users`
+## `followings`
 | Column Name    | Data Type   | Details                  |
 | -------------- | ----------- | ------------------------
 | id             | integer     | not null, primary key
-| username       | string      | not null,  unique
-| email          | string      | 
-| hashedPassword | string      | not null
+| user_id        | integer     | not null
+| post_id        | integer     | not null
+| accepted       | bool        | not null
 | createdAt      | timestamp   | not null
 | updatedAt      | timestamp   | not null
 
