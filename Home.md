@@ -1,4 +1,4 @@
-Welcome to the Robinhood2.0 wiki!
+Welcome to the Gamestagram wiki!
 
 # [Feature List](https://github.com/NJSim/capstone/wiki/Feature-List)
 List of features needed for the minimum viable product, MVP
