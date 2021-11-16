@@ -9,5 +9,5 @@ List of user stories for each feature and their respective acceptance criteria
 # [Database Schema](https://github.com/NJSim/capstone/wiki/Database-Schema)
 Schema of the PostgreSQL database
 
-# [Wireframes]()
+# [Wireframes](https://github.com/NJSim/capstone/wiki/Wireframes)
 Wireframe examples of the application
