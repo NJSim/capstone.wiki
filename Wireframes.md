@@ -1,5 +1,5 @@
 # Logged In Homepage
-[[https://github.com/NJSim/capstone/blob/main/github_files/wireframes/logged_in_homepage.png|test]
+[[https://github.com/NJSim/capstone/blob/main/github_files/wireframes/logged_in_homepage.png]]
 
 # Profile Page
 
