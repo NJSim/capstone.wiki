@@ -6,7 +6,7 @@ List of features needed for the minimum viable product, MVP
 # [User Stories]()
 List of user stories for each feature and their respective acceptance criteria
 
-# [Database Schema]()
+# [Database Schema](https://github.com/NJSim/capstone/wiki/Database-Schema)
 Schema of the PostgreSQL database
 
 # [Wireframes]()
