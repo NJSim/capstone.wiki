@@ -1,1 +1,1 @@
-[Image of Schema](https://github.com/NJSim/capstone/blob/main/github_files/Gamestagram%20DB%20Schema.pdf)
+# [Image of Schema](https://github.com/NJSim/capstone/blob/main/github_files/Gamestagram%20DB%20Schema.pdf)
