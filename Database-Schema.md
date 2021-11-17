@@ -52,7 +52,7 @@
 | -------------- | ----------- | ------------------------
 | id             | integer     | not null, primary key
 | user_id        | integer     | not null
-| post_id        | integer     | not null
+| follower_id    | integer     | not null
 | accepted       | bool        | not null
 | createdAt      | timestamp   | not null
 | updatedAt      | timestamp   | not null
