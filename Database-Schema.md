@@ -6,6 +6,7 @@
 | id             | integer     | not null, primary key
 | email          | string      | 
 | username       | string      | not null,  unique
+| bio            | text        |
 | hashedPassword | string      | not null
 | createdAt      | timestamp   | not null
 | updatedAt      | timestamp   | not null
